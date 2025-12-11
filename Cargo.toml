@@ -1,0 +1,13 @@
+[package]
+name = "autopitch"
+version = "0.1.0"
+edition = "2024"
+authors = ["paramako <paramako@gmail.com>"]
+description = "A modular pitch detection library"
+license = "MIT"
+keywords = ["audio", "pitch", "dsp", "music", "frequency"]
+categories = ["multimedia::audio"]
+repository = "https://github.com/paramako/autopitch"
+readme = "README.md"
+
+[dependencies]
